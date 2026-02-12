@@ -33,7 +33,7 @@ public class Pedido {
         this.canasta.add(producto);
     }
     public void mostrar_canasta(){
-        for (Object a:){
+        for (Object a : canasta){
             System.out.println(a.toString());
         }
     }
